@@ -249,7 +249,7 @@
     const seasonal = (data.sermons["seasonKey:" + day.seasonKey] || []).filter(sermon =>
       !excluded.has(sermon.id) && !seen.has(sermon.id));
     return {date, observance: {key: day.dayKey, title: day.title, colour: day.color || "none", sunday: day.isSunday,
-      shared}, season, exact, seasonal, chant: `${data.chant_url}?date=${date}`};
+      shared}, season, exact, seasonal, chant: `${data.chant_url}?date=${date}&cal=modern`};
   }
 
   const weekOf = date => { const start = lastSundayOn(parse(date));
