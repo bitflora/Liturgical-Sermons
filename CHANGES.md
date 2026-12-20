@@ -4,6 +4,14 @@ Corrections and revisions made after publication, most recent first. Each entry
 gives the date, the sermon and passage affected, and the nature of the change.
 Changes to the site that do not touch the texts are listed briefly.
 
+## 2026-12-20
+
+- Bernard of Clairvaux, On the Magi, paragraph 2: the English now gives Christ's three
+  successive titles as Bernard does. It reads "the same one who in exile is Solomon,
+  that is, the peaceful one, will at the judgment be Ecclesiastes, that is, the
+  preacher, and in the kingdom Idida, that is, the beloved of the Lord." The earlier
+  wording made Ecclesiastes and Idida read as separate persons. Reported in issue #1.
+
 ## 2026-12-05
 
 - Note markers in the English translation of 24 sermons (16 by Bourdaloue, five by
